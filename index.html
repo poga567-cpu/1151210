@@ -1,10 +1,11 @@
 
+
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>楊景翔｜個人自我介紹</title>
+<title>楊景翔｜個人作品集</title>
 
 <style>
 * {
@@ -26,7 +27,7 @@ nav {
     top: 0;
     width: 100%;
     padding: 15px 8%;
-    background: rgba(15,23,42,0.9);
+    background: rgba(15,23,42,0.95);
     backdrop-filter: blur(12px);
     display: flex;
     justify-content: space-between;
@@ -44,8 +45,9 @@ nav {
 nav a {
     color: #cbd5e1;
     text-decoration: none;
-    margin-left: 20px;
+    margin-left: 18px;
     font-size: 14px;
+    transition: 0.3s;
 }
 
 nav a:hover {
@@ -102,6 +104,7 @@ section {
     padding: 85px 10%;
     max-width: 1200px;
     margin: auto;
+    scroll-margin-top: 60px;
 }
 
 .section-title {
@@ -153,15 +156,10 @@ section {
     margin-bottom: 12px;
 }
 
-.highlight {
-    color: #a78bfa;
-    font-weight: bold;
-}
-
 .project-card {
     display: flex;
     flex-direction: column;
-    min-height: 220px;
+    min-height: 250px;
 }
 
 .project-card .project-type {
@@ -179,10 +177,30 @@ section {
     margin-top: 18px;
     color: #38bdf8;
     text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 .project-card a:hover {
     color: white;
+    transform: translateX(5px);
+}
+
+.github-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 25px;
+    background: #38bdf8;
+    color: #0f172a;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.github-button:hover {
+    background: #7dd3fc;
+    transform: translateY(-3px);
 }
 
 footer {
@@ -195,11 +213,13 @@ footer {
 
 @media(max-width:600px) {
     nav {
-        padding: 12px 5%;
+        padding: 12px 4%;
+        flex-wrap: wrap;
+        gap: 8px;
     }
 
     nav a {
-        margin-left: 8px;
+        margin-left: 7px;
         font-size: 12px;
     }
 
@@ -209,6 +229,10 @@ footer {
 
     section {
         padding: 65px 7%;
+    }
+
+    .section-title {
+        font-size: 25px;
     }
 }
 </style>
@@ -224,6 +248,9 @@ footer {
         <a href="#experience">學經歷</a>
         <a href="#hobby">興趣</a>
         <a href="#projects">作品集</a>
+        <a href="https://github.com/"
+           target="_blank"
+           rel="noopener noreferrer">GitHub ↗</a>
     </div>
 </nav>
 
@@ -233,11 +260,19 @@ footer {
     <h1>你好，我是 <span>楊景翔</span></h1>
     <p>AI 協作資料工程師｜持續學習・探索科技</p>
     <div class="tag">Welcome to My Portfolio</div>
+
+    <a class="github-button"
+       href="https://github.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+       探索我的 GitHub →
+    </a>
 </header>
 
 <!-- 基本資料 -->
 <section id="about">
     <h2 class="section-title">01｜基本資料 About Me</h2>
+
     <div class="about-text">
         <p>
             大家好，我是楊景翔，今年 28 歲，目前居住於台北市，
@@ -256,16 +291,19 @@ footer {
             <h3>姓名</h3>
             <p>楊景翔</p>
         </div>
+
         <div class="card">
             <div class="icon">🎂</div>
             <h3>年齡</h3>
             <p>28 歲</p>
         </div>
+
         <div class="card">
             <div class="icon">📍</div>
             <h3>居住地</h3>
             <p>台北市</p>
         </div>
+
         <div class="card">
             <div class="icon">💻</div>
             <h3>目前身分</h3>
@@ -349,7 +387,11 @@ footer {
                 規劃飛鏢課程報名流程，
                 包含課程瀏覽、時段選擇、資料填寫及報名確認。
             </p>
-            <a href="#">專案介紹 →</a>
+            <!-- 修改成自己的實際作品網址 -->
+            <a href="https://你的GitHub帳號.github.io/darts-course/"
+               target="_blank" rel="noopener noreferrer">
+               查看作品 →
+            </a>
         </div>
 
         <div class="card project-card">
@@ -360,7 +402,10 @@ footer {
                 設計飛鏢分數計算與截鏢建議工具，
                 協助使用者快速判斷下一步投擲策略。
             </p>
-            <a href="#">專案介紹 →</a>
+            <a href="https://你的GitHub帳號.github.io/darts-checkout/"
+               target="_blank" rel="noopener noreferrer">
+               查看作品 →
+            </a>
         </div>
 
         <div class="card project-card">
@@ -371,7 +416,10 @@ footer {
                 規劃人類與 AI 共同創作的互動故事，
                 透過前端技術模擬 AI 創作體驗。
             </p>
-            <a href="#">專案介紹 →</a>
+            <a href="https://你的GitHub帳號.github.io/co-write-future/"
+               target="_blank" rel="noopener noreferrer">
+               查看作品 →
+            </a>
         </div>
 
         <div class="card project-card">
@@ -382,16 +430,27 @@ footer {
                 探索搶票系統的使用流程，
                 包含使用者操作、購票流程及異常情境設計。
             </p>
-            <a href="#">專案介紹 →</a>
+            <a href="https://你的GitHub帳號.github.io/ticket-system/"
+               target="_blank" rel="noopener noreferrer">
+               查看作品 →
+            </a>
         </div>
 
     </div>
 </section>
 
-<!-- 結尾 -->
+<!-- 頁尾 -->
 <footer>
     <p>© 2026 楊景翔 | Personal Portfolio</p>
     <p>Keep Learning · Keep Creating · Keep Growing</p>
+    <p>
+        <a href="https://github.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           style="color:#38bdf8;text-decoration:none;">
+           GitHub 個人頁面 ↗
+        </a>
+    </p>
 </footer>
 
 </body>
